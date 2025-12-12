@@ -1,0 +1,97 @@
+<svg width="393" height="852" viewBox="0 0 393 852" xmlns="http://www.w3.org/2000/svg">
+  <!-- Device Frame -->
+  <rect x="0" y="0" width="393" height="852" rx="60" fill="white" stroke="#e5e7eb" stroke-width="2"/>
+  
+  <!-- Header -->
+  <g transform="translate(0, 0)">
+    <rect width="393" height="80" fill="white"/>
+    <!-- Close Button (Left) -->
+    <g transform="translate(20, 20)">
+        <line x1="0" y1="0" x2="20" y2="20" stroke="black" stroke-width="2"/>
+        <line x1="20" y1="0" x2="0" y2="20" stroke="black" stroke-width="2"/>
+    </g>
+    <!-- Logo -->
+    <text x="196.5" y="50" font-family="sans-serif" font-size="24" font-weight="800" text-anchor="middle" fill="black">SpoKer!</text>
+  </g>
+
+  <!-- Main Content (Store Layout) -->
+  <g transform="translate(0, 80)">
+    <!-- Sidebar -->
+    <rect x="0" y="0" width="80" height="692" fill="#f3f4f6"/>
+    
+    <!-- Tab 1: Goals (Active) -->
+    <rect x="0" y="0" width="80" height="80" fill="white"/>
+    <rect x="78" y="0" width="2" height="80" fill="black"/>
+    <text x="40" y="45" font-family="sans-serif" font-size="12" text-anchor="middle" fill="black">목표</text>
+    
+    <!-- Tab 2: Store -->
+    <text x="40" y="125" font-family="sans-serif" font-size="12" text-anchor="middle" fill="#6b7280">상점</text>
+    
+    <!-- Tab 3: Coins -->
+    <text x="40" y="205" font-family="sans-serif" font-size="12" text-anchor="middle" fill="#6b7280">코인</text>
+
+    <!-- Right Content Area -->
+    <g transform="translate(80, 0)">
+        <rect width="313" height="692" fill="white"/>
+        
+        <!-- Content Padding -->
+        <g transform="translate(24, 24)">
+            <!-- Current Character Card -->
+            <rect x="0" y="0" width="128" height="128" rx="8" fill="#f3f4f6"/>
+            <text x="64" y="70" font-family="sans-serif" font-size="40" text-anchor="middle" fill="#9ca3af">👤</text>
+            
+            <!-- Progress Info -->
+            <text x="0" y="150" font-family="sans-serif" font-size="14" fill="black">3,016</text>
+            <text x="265" y="150" font-family="sans-serif" font-size="14" fill="#9ca3af" text-anchor="end">10,000보</text>
+            
+            <!-- Progress Bar -->
+            <rect x="0" y="160" width="265" height="8" rx="4" fill="#e5e7eb"/>
+            <rect x="0" y="160" width="80" height="8" rx="4" fill="black"/>
+
+            <!-- Locked Character (Example) -->
+            <g transform="translate(0, 200)">
+                <rect x="0" y="0" width="128" height="128" rx="8" fill="#f3f4f6"/>
+                <text x="64" y="70" font-family="sans-serif" font-size="40" text-anchor="middle" fill="#9ca3af">🔒</text>
+                
+                <text x="0" y="150" font-family="sans-serif" font-size="14" fill="black">3,016</text>
+                <text x="265" y="150" font-family="sans-serif" font-size="14" fill="#9ca3af" text-anchor="end">50,000보</text>
+                
+                <rect x="0" y="160" width="265" height="8" rx="4" fill="#e5e7eb"/>
+                <rect x="0" y="160" width="16" height="8" rx="4" fill="#d1d5db"/>
+            </g>
+        </g>
+    </g>
+  </g>
+
+  <!-- Bottom Navigation (Hidden in Store Mode usually, but keeping consistent frame if needed, though design says overlay covers content. 
+       Based on React code: StoreModal covers content area, but Nav might be visible or hidden depending on implementation. 
+       React code says: StoreModal is in <main>, Nav is below <main>. So Nav is visible.
+       However, StoreModal usually implies full screen or overlay. 
+       Let's keep Nav for consistency with the App structure described.
+  -->
+  <g transform="translate(0, 772)">
+    <rect width="393" height="80" fill="white" stroke="#e5e7eb" stroke-width="1"/>
+    
+    <!-- Nav Items (Inactive) -->
+    <g transform="translate(25, 20)">
+      <rect width="24" height="24" fill="#9ca3af"/>
+      <text x="12" y="40" font-family="sans-serif" font-size="10" text-anchor="middle" fill="#9ca3af">운동</text>
+    </g>
+    <g transform="translate(98, 20)">
+      <rect width="24" height="24" fill="#9ca3af"/>
+      <text x="12" y="40" font-family="sans-serif" font-size="10" text-anchor="middle" fill="#9ca3af">보상</text>
+    </g>
+    <g transform="translate(171, 20)">
+      <rect width="24" height="24" fill="#9ca3af"/> <!-- Home inactive when store is open? Or just overlay. Let's make it gray to show focus is elsewhere -->
+      <text x="12" y="40" font-family="sans-serif" font-size="10" text-anchor="middle" fill="#9ca3af">홈</text>
+    </g>
+    <g transform="translate(244, 20)">
+      <rect width="24" height="24" fill="#9ca3af"/>
+      <text x="12" y="40" font-family="sans-serif" font-size="10" text-anchor="middle" fill="#9ca3af">커뮤니티</text>
+    </g>
+    <g transform="translate(317, 20)">
+      <rect width="24" height="24" fill="#9ca3af"/>
+      <text x="12" y="40" font-family="sans-serif" font-size="10" text-anchor="middle" fill="#9ca3af">마이</text>
+    </g>
+  </g>
+</svg>

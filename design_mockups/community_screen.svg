@@ -1,0 +1,93 @@
+<svg width="393" height="852" viewBox="0 0 393 852" xmlns="http://www.w3.org/2000/svg">
+  <!-- Device Frame -->
+  <rect x="0" y="0" width="393" height="852" rx="60" fill="white" stroke="#e5e7eb" stroke-width="2"/>
+  
+  <!-- Header -->
+  <g transform="translate(0, 0)">
+    <rect width="393" height="80" fill="white"/>
+    <text x="196.5" y="50" font-family="sans-serif" font-size="24" font-weight="800" text-anchor="middle" fill="black">SpoKer!</text>
+  </g>
+
+  <!-- Main Content (Community) -->
+  <g transform="translate(0, 80)">
+    <rect width="393" height="692" fill="white"/>
+    
+    <!-- Sub Header -->
+    <g transform="translate(0, 0)">
+        <rect width="393" height="60" fill="white" stroke="#e5e7eb" stroke-width="1"/>
+        <text x="20" y="35" font-family="sans-serif" font-size="18" font-weight="bold">내 지역 화랑도 보기</text>
+        <rect x="260" y="15" width="113" height="30" rx="6" fill="black"/>
+        <text x="316.5" y="35" font-family="sans-serif" font-size="12" fill="white" text-anchor="middle">화랑도 조직하기</text>
+    </g>
+
+    <!-- List Items -->
+    <g transform="translate(0, 60)">
+        <!-- Item 1 -->
+        <g transform="translate(0, 0)">
+            <rect width="393" height="60" fill="white"/>
+            <line x1="20" y1="60" x2="373" y2="60" stroke="#f3f4f6" stroke-width="1"/>
+            <text x="24" y="35" font-family="sans-serif" font-size="16">행궁동 화랑도</text>
+            <text x="369" y="35" font-family="sans-serif" font-size="14" fill="#6b7280" text-anchor="end">24명</text>
+        </g>
+        <!-- Item 2 -->
+        <g transform="translate(0, 60)">
+            <rect width="393" height="60" fill="white"/>
+            <line x1="20" y1="60" x2="373" y2="60" stroke="#f3f4f6" stroke-width="1"/>
+            <text x="24" y="35" font-family="sans-serif" font-size="16">인계동 화랑도</text>
+            <text x="369" y="35" font-family="sans-serif" font-size="14" fill="#6b7280" text-anchor="end">18명</text>
+        </g>
+        <!-- Item 3 -->
+        <g transform="translate(0, 120)">
+            <rect width="393" height="60" fill="white"/>
+            <line x1="20" y1="60" x2="373" y2="60" stroke="#f3f4f6" stroke-width="1"/>
+            <text x="24" y="35" font-family="sans-serif" font-size="16">매교동 화랑도</text>
+            <text x="369" y="35" font-family="sans-serif" font-size="14" fill="#6b7280" text-anchor="end">32명</text>
+        </g>
+        <!-- Item 4 -->
+        <g transform="translate(0, 180)">
+            <rect width="393" height="60" fill="white"/>
+            <line x1="20" y1="60" x2="373" y2="60" stroke="#f3f4f6" stroke-width="1"/>
+            <text x="24" y="35" font-family="sans-serif" font-size="16">매산동 화랑도</text>
+            <text x="369" y="35" font-family="sans-serif" font-size="14" fill="#6b7280" text-anchor="end">15명</text>
+        </g>
+        <!-- Item 5 -->
+        <g transform="translate(0, 240)">
+            <rect width="393" height="60" fill="white"/>
+            <line x1="20" y1="60" x2="373" y2="60" stroke="#f3f4f6" stroke-width="1"/>
+            <text x="24" y="35" font-family="sans-serif" font-size="16">고등동 화랑도</text>
+            <text x="369" y="35" font-family="sans-serif" font-size="14" fill="#6b7280" text-anchor="end">27명</text>
+        </g>
+    </g>
+  </g>
+
+  <!-- Bottom Navigation -->
+  <g transform="translate(0, 772)">
+    <rect width="393" height="80" fill="white" stroke="#e5e7eb" stroke-width="1"/>
+    
+    <!-- Exercise -->
+    <g transform="translate(25, 20)">
+      <rect width="24" height="24" fill="#9ca3af"/>
+      <text x="12" y="40" font-family="sans-serif" font-size="10" text-anchor="middle" fill="#9ca3af">운동</text>
+    </g>
+    <!-- Rewards -->
+    <g transform="translate(98, 20)">
+      <rect width="24" height="24" fill="#9ca3af"/>
+      <text x="12" y="40" font-family="sans-serif" font-size="10" text-anchor="middle" fill="#9ca3af">보상</text>
+    </g>
+    <!-- Home -->
+    <g transform="translate(171, 20)">
+      <rect width="24" height="24" fill="#9ca3af"/>
+      <text x="12" y="40" font-family="sans-serif" font-size="10" text-anchor="middle" fill="#9ca3af">홈</text>
+    </g>
+    <!-- Community (Active) -->
+    <g transform="translate(244, 20)">
+      <rect width="24" height="24" fill="black"/>
+      <text x="12" y="40" font-family="sans-serif" font-size="10" text-anchor="middle" fill="black">커뮤니티</text>
+    </g>
+    <!-- Profile -->
+    <g transform="translate(317, 20)">
+      <rect width="24" height="24" fill="#9ca3af"/>
+      <text x="12" y="40" font-family="sans-serif" font-size="10" text-anchor="middle" fill="#9ca3af">마이</text>
+    </g>
+  </g>
+</svg>
