@@ -1,0 +1,55 @@
+<svg width="393" height="852" viewBox="0 0 393 852" xmlns="http://www.w3.org/2000/svg">
+  <!-- Device Frame -->
+  <rect x="0" y="0" width="393" height="852" rx="60" fill="white" stroke="#e5e7eb" stroke-width="2"/>
+  
+  <!-- Header -->
+  <g transform="translate(0, 0)">
+    <rect width="393" height="80" fill="white"/>
+    <!-- Logo -->
+    <text x="196.5" y="50" font-family="sans-serif" font-size="24" font-weight="800" text-anchor="middle" fill="black">SpoKer!</text>
+    <!-- Store Icon (Right) -->
+    <circle cx="353" cy="40" r="20" fill="black"/>
+    <path d="M348 40 L358 40 M353 35 L353 45" stroke="white" stroke-width="2"/> <!-- Simple icon representation -->
+  </g>
+
+  <!-- Main Content (Home) -->
+  <g transform="translate(0, 80)">
+    <rect width="393" height="692" fill="white"/>
+    
+    <!-- Character Placeholder -->
+    <rect x="100.5" y="250" width="192" height="192" fill="#f3f4f6" rx="10"/>
+    <text x="196.5" y="350" font-family="sans-serif" font-size="16" text-anchor="middle" fill="#9ca3af">Character Image</text>
+  </g>
+
+  <!-- Bottom Navigation -->
+  <g transform="translate(0, 772)">
+    <rect width="393" height="80" fill="white" stroke="#e5e7eb" stroke-width="1"/>
+    
+    <!-- Nav Items -->
+    <!-- Exercise -->
+    <g transform="translate(25, 20)">
+      <rect width="24" height="24" fill="#9ca3af"/>
+      <text x="12" y="40" font-family="sans-serif" font-size="10" text-anchor="middle" fill="#9ca3af">운동</text>
+    </g>
+    <!-- Rewards -->
+    <g transform="translate(98, 20)">
+      <rect width="24" height="24" fill="#9ca3af"/>
+      <text x="12" y="40" font-family="sans-serif" font-size="10" text-anchor="middle" fill="#9ca3af">보상</text>
+    </g>
+    <!-- Home (Active) -->
+    <g transform="translate(171, 20)">
+      <rect width="24" height="24" fill="black"/>
+      <text x="12" y="40" font-family="sans-serif" font-size="10" text-anchor="middle" fill="black">홈</text>
+    </g>
+    <!-- Community -->
+    <g transform="translate(244, 20)">
+      <rect width="24" height="24" fill="#9ca3af"/>
+      <text x="12" y="40" font-family="sans-serif" font-size="10" text-anchor="middle" fill="#9ca3af">커뮤니티</text>
+    </g>
+    <!-- Profile -->
+    <g transform="translate(317, 20)">
+      <rect width="24" height="24" fill="#9ca3af"/>
+      <text x="12" y="40" font-family="sans-serif" font-size="10" text-anchor="middle" fill="#9ca3af">마이</text>
+    </g>
+  </g>
+</svg>

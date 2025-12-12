@@ -1,0 +1,84 @@
+<svg width="393" height="852" viewBox="0 0 393 852" xmlns="http://www.w3.org/2000/svg">
+  <!-- Device Frame -->
+  <rect x="0" y="0" width="393" height="852" rx="60" fill="white" stroke="#e5e7eb" stroke-width="2"/>
+  
+  <!-- Header -->
+  <g transform="translate(0, 0)">
+    <rect width="393" height="80" fill="white"/>
+    <text x="196.5" y="50" font-family="sans-serif" font-size="24" font-weight="800" text-anchor="middle" fill="black">SpoKer!</text>
+  </g>
+
+  <!-- Main Content (Exercise) -->
+  <g transform="translate(0, 80)">
+    <!-- Stats Section -->
+    <rect width="393" height="100" fill="white"/>
+    <line x1="0" y1="100" x2="393" y2="100" stroke="#e5e7eb" stroke-width="1"/>
+    
+    <!-- Stat 1: Steps -->
+    <g transform="translate(0, 20)">
+        <text x="49" y="30" font-family="sans-serif" font-size="20" text-anchor="middle" fill="black">8,542</text>
+        <text x="49" y="50" font-family="sans-serif" font-size="12" text-anchor="middle" fill="#6b7280">걸음 수</text>
+    </g>
+    <!-- Stat 2: Distance -->
+    <g transform="translate(98, 20)">
+        <text x="49" y="30" font-family="sans-serif" font-size="20" text-anchor="middle" fill="black">6.2</text>
+        <text x="49" y="50" font-family="sans-serif" font-size="12" text-anchor="middle" fill="#6b7280">km</text>
+    </g>
+    <!-- Stat 3: Time -->
+    <g transform="translate(196, 20)">
+        <text x="49" y="30" font-family="sans-serif" font-size="20" text-anchor="middle" fill="black">1:24</text>
+        <text x="49" y="50" font-family="sans-serif" font-size="12" text-anchor="middle" fill="#6b7280">시간</text>
+    </g>
+    <!-- Stat 4: Pace -->
+    <g transform="translate(294, 20)">
+        <text x="49" y="30" font-family="sans-serif" font-size="20" text-anchor="middle" fill="black">5'32"</text>
+        <text x="49" y="50" font-family="sans-serif" font-size="12" text-anchor="middle" fill="#6b7280">페이스</text>
+    </g>
+
+    <!-- Map Section -->
+    <g transform="translate(0, 100)">
+        <rect width="393" height="592" fill="#f3f4f6"/>
+        
+        <!-- Grid Pattern (Simplified) -->
+        <path d="M0 0 L393 0 M0 40 L393 40 M0 80 L393 80 M0 120 L393 120 M0 160 L393 160 M0 200 L393 200 M0 240 L393 240 M0 280 L393 280 M0 320 L393 320 M0 360 L393 360 M0 400 L393 400 M0 440 L393 440 M0 480 L393 480 M0 520 L393 520 M0 560 L393 560" stroke="#e5e7eb" stroke-width="1"/>
+        <path d="M0 0 L0 592 M40 0 L40 592 M80 0 L80 592 M120 0 L120 592 M160 0 L160 592 M200 0 L200 592 M240 0 L240 592 M280 0 L280 592 M320 0 L320 592 M360 0 L360 592" stroke="#e5e7eb" stroke-width="1"/>
+
+        <!-- Path -->
+        <path d="M 50 100 Q 100 120, 110 180 T 170 260 Q 200 320, 230 380 T 290 460 Q 320 500, 350 520" fill="none" stroke="black" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+        
+        <!-- Current Location -->
+        <circle cx="350" cy="520" r="10" fill="#1e3a8a" stroke="white" stroke-width="3"/>
+    </g>
+  </g>
+
+  <!-- Bottom Navigation -->
+  <g transform="translate(0, 772)">
+    <rect width="393" height="80" fill="white" stroke="#e5e7eb" stroke-width="1"/>
+    
+    <!-- Exercise (Active) -->
+    <g transform="translate(25, 20)">
+      <rect width="24" height="24" fill="black"/>
+      <text x="12" y="40" font-family="sans-serif" font-size="10" text-anchor="middle" fill="black">운동</text>
+    </g>
+    <!-- Rewards -->
+    <g transform="translate(98, 20)">
+      <rect width="24" height="24" fill="#9ca3af"/>
+      <text x="12" y="40" font-family="sans-serif" font-size="10" text-anchor="middle" fill="#9ca3af">보상</text>
+    </g>
+    <!-- Home -->
+    <g transform="translate(171, 20)">
+      <rect width="24" height="24" fill="#9ca3af"/>
+      <text x="12" y="40" font-family="sans-serif" font-size="10" text-anchor="middle" fill="#9ca3af">홈</text>
+    </g>
+    <!-- Community -->
+    <g transform="translate(244, 20)">
+      <rect width="24" height="24" fill="#9ca3af"/>
+      <text x="12" y="40" font-family="sans-serif" font-size="10" text-anchor="middle" fill="#9ca3af">커뮤니티</text>
+    </g>
+    <!-- Profile -->
+    <g transform="translate(317, 20)">
+      <rect width="24" height="24" fill="#9ca3af"/>
+      <text x="12" y="40" font-family="sans-serif" font-size="10" text-anchor="middle" fill="#9ca3af">마이</text>
+    </g>
+  </g>
+</svg>
